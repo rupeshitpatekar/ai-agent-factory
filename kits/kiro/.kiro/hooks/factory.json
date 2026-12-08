@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Check context budget",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "sh .kiro/agent-factory/memory.sh .kiro/steering/factory.md"
+      }
+    }
+  ]
+}

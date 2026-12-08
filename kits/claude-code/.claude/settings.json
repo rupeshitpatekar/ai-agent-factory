@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/.claude/agent-factory/memory.sh\" .claude/CLAUDE.md"
+          },
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/agent-factory/stop.py\"",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionEnd": [
+      {
+        "type": "command",
+        "bash": "sh .github/agent-factory/memory.sh .github/copilot-instructions.md",
+        "cwd": "."
+      }
+    ],
+    "agentStop": [
+      {
+        "type": "command",
+        "bash": "python3 .github/agent-factory/stop.py",
+        "cwd": "."
+      }
+    ]
+  }
+}
